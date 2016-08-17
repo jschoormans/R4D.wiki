@@ -19,9 +19,7 @@ An MRecon output MR, and a full parameter list P can be ouput: [MR,P]= FullRecon
 * P.resultsfolder       		full path of folder where results should be saved (standard P.folder/Results)
 * P.coil_survey         		filename of .raw coil_survey file
 * P.sense_ref           		filename of .raw sense_ref file
-*  
 * P.recontype           		'3D'; 'DCE'; '4D' (standard:3D)
-*  
 * P.sensitivitymaps      		true/false; use of sense maps for coil combinations (standard false)
 * P.sensitvitymapscalc  		way of calculating sensitivity maps: sense (standard)/espirit
 * P.dynamicespirit		true/false (for 4D/DCE), estimates maps from frame data instead of all data 
