@@ -1,6 +1,9 @@
-4D BINNING 
+# 4D BINNING 
+
 The function ksp2frames() has many different options for binning of a signal for 4D reconstructions. This can be used stand-alone or in combination with FullRecon_SoS().
+
  In this case, the relevant parameters should be put in the struct P.binparams. Note that when using this function in combination with FullRecon_SoS; many of these parameters will be already set. However, many can optionally be changed to suit your needs.
+
 params.gatingchans: 		channels to use in self-gating
 params.gatingmethod=		'ZIP' / 'PCA'other sorting methods
 params.goldenangle : 		angle (in degrees) used for acquisition
