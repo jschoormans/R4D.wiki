@@ -1,6 +1,6 @@
 Welcome to the R4D wiki!
 
-GoldenAngle Stack-of-Stars reconstruction README v1.0
+#GoldenAngle Stack-of-Stars reconstruction README v1.0
 This works in combination with Gyrotools and the BART toolbox! 
 
 ### Acquiring a dataset 
