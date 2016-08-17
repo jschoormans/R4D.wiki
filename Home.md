@@ -1,13 +1,18 @@
 Welcome to the R4D wiki!
+
 GoldenAngle Stack-of-Stars reconstruction README v1.0
+
 Acquiring a dataset 
 TO DO: describe patch settings
+
 Reconstruction
 Be sure to add MRecon, BART toolbox and the Golden Angle paths to your matlab search path!
 A reconstruction can be started with the command: GoldenAngle(); 
 You will be asked to pick the .raw file to reconstruct, and a 3D measurement of the full dataset will be reconstructed and saved as a Nifti. A .txt file will be saved in the same locations, listing the parameters used for reconstruction.
 You can specify options in a structure parameter P, and start the reconstruction with GoldenAngle(P);
 An MRecon output MR, and a full parameter list P can be ouput: [MR,P]= FullRecon_SoS(P);
+
+
 List of optional parameters
 P.folder              		full path of folder where raw files are located (include / at the end)
 P.file                		filename of .raw scan file
