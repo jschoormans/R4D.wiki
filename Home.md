@@ -41,9 +41,10 @@ P.sensitvitymapscalc
 'sense':  sense maps will be calculated from measured coil_survey and sense_ref scans. If these are not provided in P.coil_survey and P.sense_ref, you will be asked to specify the files. (standard)
 'espirit': sense maps will be calculated from the center of k-space
 
-If yolu do a dynamic reconstruction (4D/DCE) you can choose to make sensitivity maps based on the frame-data only. This option can be done with the option P.dynamicespirit=true
+If you do a dynamic reconstruction (4D/DCE) you can choose to make sensitivity maps based on the frame-data only. This option can be done with the option P.dynamicespirit=true
  
 P.recontype
-'3D': all the spokes in the datasets will be used to reconstruct one dataset. (standard)
-'4D': A retrospectively gated 4D reconstruction with a CS TV constraint will be used
-'DCE': A specified number of spokes will be used per frame. Reconstruction used CS with a TV constraint.
+*'3D': all the spokes in the datasets will be used to reconstruct one dataset. (standard)
+*'4D': A retrospectively gated 4D reconstruction with a CS TV constraint will be used
+*'5D': A 4D recon for multiple echo times. Binning signal of first echo will be used for all echoes.
+*'DCE': A specified number of spokes will be used per frame. Reconstruction used CS with a TV constraint.
